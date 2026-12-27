@@ -1,5 +1,1601 @@
 [
 {
+"file": "NexusOS/ Knights-of-Sidonia.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 304452
+},
+{
+"file": "NexusOS/404-page_not_found.webp",
+"width": 2560,
+"height": 1440,
+"bytes": 333168
+},
+{
+"file": "NexusOS/Abstract - Nature.webp",
+"width": 3000,
+"height": 1686,
+"bytes": 341258
+},
+{
+"file": "NexusOS/Anime - Landscape.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 846294
+},
+{
+"file": "NexusOS/Anime-City-Night.webp",
+"width": 3840,
+"height": 2165,
+"bytes": 1072418
+},
+{
+"file": "NexusOS/Anime-Girl-Night-Sky.webp",
+"width": 1952,
+"height": 1120,
+"bytes": 239180
+},
+{
+"file": "NexusOS/Anime-Girl-Rain.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 879782
+},
+{
+"file": "NexusOS/Anime-Girl1.webp",
+"width": 3840,
+"height": 2203,
+"bytes": 562586
+},
+{
+"file": "NexusOS/Anime-Girl2.webp",
+"width": 3840,
+"height": 2203,
+"bytes": 684200
+},
+{
+"file": "NexusOS/Anime-Girl3.webp",
+"width": 1952,
+"height": 1120,
+"bytes": 225692
+},
+{
+"file": "NexusOS/Anime-Girl4.webp",
+"width": 2565,
+"height": 1447,
+"bytes": 237640
+},
+{
+"file": "NexusOS/Anime-Girl5.webp",
+"width": 2560,
+"height": 1440,
+"bytes": 385300
+},
+{
+"file": "NexusOS/Anime-Japan-Street.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 830792
+},
+{
+"file": "NexusOS/Anime-Purple-eyes.webp",
+"width": 1920,
+"height": 1080,
+"bytes": 64548
+},
+{
+"file": "NexusOS/Anime-Room.webp",
+"width": 3840,
+"height": 2203,
+"bytes": 706952
+},
+{
+"file": "NexusOS/Arcade_decay_red.webp",
+"width": 3840,
+"height": 2560,
+"bytes": 1492212
+},
+{
+"file": "NexusOS/Arch-chan_to.webp",
+"width": 3840,
+"height": 2146,
+"bytes": 466758
+},
+{
+"file": "NexusOS/Autumn-1920x1080.webp",
+"width": 2560,
+"height": 1600,
+"bytes": 706370
+},
+{
+"file": "NexusOS/Backyard.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 532004
+},
+{
+"file": "NexusOS/Balcony-ja.webp",
+"width": 1920,
+"height": 1080,
+"bytes": 263136
+},
+{
+"file": "NexusOS/Beach-Dark.webp",
+"width": 3840,
+"height": 2025,
+"bytes": 358852
+},
+{
+"file": "NexusOS/Beach_light.webp",
+"width": 3840,
+"height": 2025,
+"bytes": 468492
+},
+{
+"file": "NexusOS/Beer-Girl.webp",
+"width": 2553,
+"height": 1432,
+"bytes": 318990
+},
+{
+"file": "NexusOS/Bonsai-Plant.webp",
+"width": 2912,
+"height": 1632,
+"bytes": 667240
+},
+{
+"file": "NexusOS/Buildings.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 213952
+},
+{
+"file": "NexusOS/BytheWater-1920x1080.webp",
+"width": 2560,
+"height": 1600,
+"bytes": 565614
+},
+{
+"file": "NexusOS/Candle-Photo.webp",
+"width": 2912,
+"height": 1632,
+"bytes": 369854
+},
+{
+"file": "NexusOS/Canopee-3840x2160.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 340724
+},
+{
+"file": "NexusOS/Cartoon.webp",
+"width": 2880,
+"height": 1620,
+"bytes": 83032
+},
+{
+"file": "NexusOS/Cascade-3840x2160.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 171258
+},
+{
+"file": "NexusOS/City-Night.webp",
+"width": 2912,
+"height": 1632,
+"bytes": 428598
+},
+{
+"file": "NexusOS/City-Rain.webp",
+"width": 2912,
+"height": 1632,
+"bytes": 642986
+},
+{
+"file": "NexusOS/City-Rainy-Night.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 1132700
+},
+{
+"file": "NexusOS/City_dark.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 829026
+},
+{
+"file": "NexusOS/City_light.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 1160942
+},
+{
+"file": "NexusOS/Classroom.webp",
+"width": 1200,
+"height": 585,
+"bytes": 120560
+},
+{
+"file": "NexusOS/Cluster-3840x2160.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 324990
+},
+{
+"file": "NexusOS/Coffee-1.webp",
+"width": 3840,
+"height": 2560,
+"bytes": 488924
+},
+{
+"file": "NexusOS/Coffee-2.webp",
+"width": 3840,
+"height": 2560,
+"bytes": 862424
+},
+{
+"file": "NexusOS/ColdRipple-1920x1080.webp",
+"width": 2560,
+"height": 1600,
+"bytes": 325722
+},
+{
+"file": "NexusOS/Comets-of-that-night.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 365632
+},
+{
+"file": "NexusOS/Concept-Japanese house.webp",
+"width": 1920,
+"height": 1080,
+"bytes": 503114
+},
+{
+"file": "NexusOS/Courtside-Sunset.webp",
+"width": 2912,
+"height": 1632,
+"bytes": 1009060
+},
+{
+"file": "NexusOS/Crater.webp",
+"width": 1920,
+"height": 1080,
+"bytes": 353426
+},
+{
+"file": "NexusOS/CuteCat.webp",
+"width": 2912,
+"height": 1632,
+"bytes": 286476
+},
+{
+"file": "NexusOS/Dark_Nature.webp",
+"width": 2563,
+"height": 1436,
+"bytes": 207458
+},
+{
+"file": "NexusOS/Dark_window.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 119934
+},
+{
+"file": "NexusOS/DarkestHour-1920x1080.webp",
+"width": 2560,
+"height": 1600,
+"bytes": 83846
+},
+{
+"file": "NexusOS/Dessert-Dark.webp",
+"width": 3840,
+"height": 2025,
+"bytes": 220142
+},
+{
+"file": "NexusOS/Dessert_light.webp",
+"width": 3840,
+"height": 2025,
+"bytes": 358026
+},
+{
+"file": "NexusOS/Dreamy-Aesthetic-Home-Under-Moonlight.webp",
+"width": 2912,
+"height": 1632,
+"bytes": 1220710
+},
+{
+"file": "NexusOS/EveningGlow-1920x1080.webp",
+"width": 2560,
+"height": 1600,
+"bytes": 902852
+},
+{
+"file": "NexusOS/FallenLeaf-1920x1080.webp",
+"width": 2560,
+"height": 1600,
+"bytes": 314518
+},
+{
+"file": "NexusOS/Fantasy - Mountain Lake.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 1094112
+},
+{
+"file": "NexusOS/Fantasy - Mountain Sky.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 1856806
+},
+{
+"file": "NexusOS/Fantasy - Sunset.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 560642
+},
+{
+"file": "NexusOS/Fantasy-Autumn.webp",
+"width": 1920,
+"height": 1080,
+"bytes": 255322
+},
+{
+"file": "NexusOS/Fantasy-Garden.webp",
+"width": 3840,
+"height": 2203,
+"bytes": 775926
+},
+{
+"file": "NexusOS/Fantasy-Hongkong.webp",
+"width": 1920,
+"height": 1080,
+"bytes": 161546
+},
+{
+"file": "NexusOS/Fantasy-IcyMountain.webp",
+"width": 3840,
+"height": 2130,
+"bytes": 546648
+},
+{
+"file": "NexusOS/Fantasy-Japanese-Street.webp",
+"width": 2912,
+"height": 1632,
+"bytes": 1390042
+},
+{
+"file": "NexusOS/Fantasy-Lake1.webp",
+"width": 3840,
+"height": 2203,
+"bytes": 828598
+},
+{
+"file": "NexusOS/Fantasy-Lake2.webp",
+"width": 3840,
+"height": 2203,
+"bytes": 843286
+},
+{
+"file": "NexusOS/Fantasy-Lake3.webp",
+"width": 2912,
+"height": 1632,
+"bytes": 1280172
+},
+{
+"file": "NexusOS/Fantasy-Landscape1.webp",
+"width": 2304,
+"height": 1536,
+"bytes": 378430
+},
+{
+"file": "NexusOS/Fantasy-Landscape2.webp",
+"width": 3840,
+"height": 2203,
+"bytes": 1053536
+},
+{
+"file": "NexusOS/Fantasy-Landscape3.webp",
+"width": 3831,
+"height": 2160,
+"bytes": 1735560
+},
+{
+"file": "NexusOS/Fantasy-Lanscape-Night.webp",
+"width": 3840,
+"height": 2130,
+"bytes": 332744
+},
+{
+"file": "NexusOS/Fantasy-Medieval_Travern.webp",
+"width": 2184,
+"height": 1224,
+"bytes": 319770
+},
+{
+"file": "NexusOS/Fantasy-Mountain.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 2830302
+},
+{
+"file": "NexusOS/Fantasy-Snow-Valley.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 745536
+},
+{
+"file": "NexusOS/Fantasy-Waterfall.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 1791484
+},
+{
+"file": "NexusOS/Flower-1.webp",
+"width": 3840,
+"height": 2155,
+"bytes": 868416
+},
+{
+"file": "NexusOS/Flower-2.webp",
+"width": 3840,
+"height": 2868,
+"bytes": 1726138
+},
+{
+"file": "NexusOS/Flower-3.webp",
+"width": 2912,
+"height": 1632,
+"bytes": 757430
+},
+{
+"file": "NexusOS/FlyingKonqui-1920x1080.webp",
+"width": 2560,
+"height": 1600,
+"bytes": 68094
+},
+{
+"file": "NexusOS/Fog-Forest-Everforest.webp",
+"width": 3840,
+"height": 2550,
+"bytes": 562082
+},
+{
+"file": "NexusOS/Forest-Dark.webp",
+"width": 3840,
+"height": 2025,
+"bytes": 215816
+},
+{
+"file": "NexusOS/Forest-Light.webp",
+"width": 3840,
+"height": 2025,
+"bytes": 820758
+},
+{
+"file": "NexusOS/Fuji-Dark.webp",
+"width": 3840,
+"height": 2025,
+"bytes": 402904
+},
+{
+"file": "NexusOS/Fuji_light.webp",
+"width": 3840,
+"height": 2025,
+"bytes": 955066
+},
+{
+"file": "NexusOS/Game-GTA.webp",
+"width": 2912,
+"height": 1632,
+"bytes": 1188490
+},
+{
+"file": "NexusOS/Garage.webp",
+"width": 3644,
+"height": 1753,
+"bytes": 487138
+},
+{
+"file": "NexusOS/Garden-Dark.webp",
+"width": 3840,
+"height": 2025,
+"bytes": 662018
+},
+{
+"file": "NexusOS/Garden-Light.webp",
+"width": 3840,
+"height": 2025,
+"bytes": 631514
+},
+{
+"file": "NexusOS/Grey-1920x1080.webp",
+"width": 2560,
+"height": 1600,
+"bytes": 175158
+},
+{
+"file": "NexusOS/IT_guy.webp",
+"width": 1920,
+"height": 1080,
+"bytes": 185808
+},
+{
+"file": "NexusOS/Kite-1920x1080.webp",
+"width": 2560,
+"height": 1600,
+"bytes": 187092
+},
+{
+"file": "NexusOS/Kokkini-3840x2160.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 252612
+},
+{
+"file": "NexusOS/Lady-Dark.webp",
+"width": 3840,
+"height": 2128,
+"bytes": 546030
+},
+{
+"file": "NexusOS/Lady-Light.webp",
+"width": 3840,
+"height": 2128,
+"bytes": 575920
+},
+{
+"file": "NexusOS/Lady.webp",
+"width": 1920,
+"height": 1080,
+"bytes": 86748
+},
+{
+"file": "NexusOS/Lake.webp",
+"width": 1800,
+"height": 1200,
+"bytes": 267844
+},
+{
+"file": "NexusOS/Linux-user-Room.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 713318
+},
+{
+"file": "NexusOS/Lofi - Anime Girl Balcony.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 799090
+},
+{
+"file": "NexusOS/Lofi - Anime Girl Coder.webp",
+"width": 3840,
+"height": 2194,
+"bytes": 776256
+},
+{
+"file": "NexusOS/Lofi - Anime Girl.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 1134414
+},
+{
+"file": "NexusOS/Lofi - Anime Girl2.webp",
+"width": 3840,
+"height": 2150,
+"bytes": 1234272
+},
+{
+"file": "NexusOS/Lofi - Chill Room.webp",
+"width": 2912,
+"height": 1632,
+"bytes": 950768
+},
+{
+"file": "NexusOS/Lofi - Chill Room2.webp",
+"width": 3840,
+"height": 2152,
+"bytes": 1507996
+},
+{
+"file": "NexusOS/Lofi - Study.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 405896
+},
+{
+"file": "NexusOS/Lofi-Anime-Room.webp",
+"width": 2912,
+"height": 1632,
+"bytes": 1233338
+},
+{
+"file": "NexusOS/Lofi-Cafe1.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 858328
+},
+{
+"file": "NexusOS/Lofi-Cafe2.webp",
+"width": 2912,
+"height": 1632,
+"bytes": 895266
+},
+{
+"file": "NexusOS/Lofi-Computer.webp",
+"width": 2912,
+"height": 1632,
+"bytes": 325454
+},
+{
+"file": "NexusOS/Lofi-Desktop-Man-Studying.webp",
+"width": 2088,
+"height": 1080,
+"bytes": 373632
+},
+{
+"file": "NexusOS/Lofi-Kitchen.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 430600
+},
+{
+"file": "NexusOS/Lofi-Room.webp",
+"width": 3840,
+"height": 2165,
+"bytes": 883838
+},
+{
+"file": "NexusOS/Lofi-Urban-Nightscape.webp",
+"width": 2184,
+"height": 1224,
+"bytes": 489784
+},
+{
+"file": "NexusOS/Lofi_Cat.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 276562
+},
+{
+"file": "NexusOS/Lowpoly_Street.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 244772
+},
+{
+"file": "NexusOS/Manga-Girl-Rain.webp",
+"width": 3083,
+"height": 1734,
+"bytes": 908948
+},
+{
+"file": "NexusOS/Manga-Portal.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 1855032
+},
+{
+"file": "NexusOS/Manga-Shrine.webp",
+"width": 2800,
+"height": 1575,
+"bytes": 1376666
+},
+{
+"file": "NexusOS/Mecha-Nostalgia.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 2488064
+},
+{
+"file": "NexusOS/Messy-Room.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 1536440
+},
+{
+"file": "NexusOS/Minimal_Squares.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 93586
+},
+{
+"file": "NexusOS/Mountain.webp",
+"width": 1920,
+"height": 1080,
+"bytes": 243660
+},
+{
+"file": "NexusOS/Mountain_dark.webp",
+"width": 2560,
+"height": 1440,
+"bytes": 156900
+},
+{
+"file": "NexusOS/Mountain_light.webp",
+"width": 2560,
+"height": 1440,
+"bytes": 123540
+},
+{
+"file": "NexusOS/Nature - Concept Butterflies.webp",
+"width": 2912,
+"height": 1632,
+"bytes": 1572280
+},
+{
+"file": "NexusOS/Nature - Flower.webp",
+"width": 2912,
+"height": 1632,
+"bytes": 1455608
+},
+{
+"file": "NexusOS/Nature - Lake.webp",
+"width": 2912,
+"height": 1632,
+"bytes": 545674
+},
+{
+"file": "NexusOS/Nature - Waterfall.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 1082606
+},
+{
+"file": "NexusOS/Nature.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 1396176
+},
+{
+"file": "NexusOS/Night monochrome.webp",
+"width": 3840,
+"height": 1968,
+"bytes": 219574
+},
+{
+"file": "NexusOS/Night-City.webp",
+"width": 3840,
+"height": 2560,
+"bytes": 631256
+},
+{
+"file": "NexusOS/Night_City.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 333022
+},
+{
+"file": "NexusOS/Northern Lights1.webp",
+"width": 1920,
+"height": 1080,
+"bytes": 537208
+},
+{
+"file": "NexusOS/Northern Lights2.webp",
+"width": 1920,
+"height": 1200,
+"bytes": 401732
+},
+{
+"file": "NexusOS/Northern Lights3.webp",
+"width": 3584,
+"height": 2048,
+"bytes": 545090
+},
+{
+"file": "NexusOS/Northern Lights4.webp",
+"width": 1920,
+"height": 1200,
+"bytes": 221930
+},
+{
+"file": "NexusOS/Northern Lights5.webp",
+"width": 2048,
+"height": 1360,
+"bytes": 459050
+},
+{
+"file": "NexusOS/Northern Lights6.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 956916
+},
+{
+"file": "NexusOS/Northern Lights7.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 1082276
+},
+{
+"file": "NexusOS/OneStandsOut-1920x1080.webp",
+"width": 2560,
+"height": 1600,
+"bytes": 918696
+},
+{
+"file": "NexusOS/Opal-3840x2160.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 366870
+},
+{
+"file": "NexusOS/Pastel-Window.webp",
+"width": 2880,
+"height": 1620,
+"bytes": 799948
+},
+{
+"file": "NexusOS/PastelHills-1920x1080.webp",
+"width": 3200,
+"height": 2000,
+"bytes": 128950
+},
+{
+"file": "NexusOS/Patak-3840x2160.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 472682
+},
+{
+"file": "NexusOS/Path-1920x1080.webp",
+"width": 2560,
+"height": 1600,
+"bytes": 1175794
+},
+{
+"file": "NexusOS/Patterns.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 221668
+},
+{
+"file": "NexusOS/Purple-Blue-spasm.webp",
+"width": 1920,
+"height": 1080,
+"bytes": 387806
+},
+{
+"file": "NexusOS/Purple-Nightmare.webp",
+"width": 1680,
+"height": 1050,
+"bytes": 342782
+},
+{
+"file": "NexusOS/Purple-Star.webp",
+"width": 3840,
+"height": 2560,
+"bytes": 373726
+},
+{
+"file": "NexusOS/Purple-Twisted-Cool-Galaxy.webp",
+"width": 2880,
+"height": 1800,
+"bytes": 1734910
+},
+{
+"file": "NexusOS/Purple-bedroom-monsters.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 346430
+},
+{
+"file": "NexusOS/Purple-clouds-car-headlights.webp",
+"width": 1920,
+"height": 1080,
+"bytes": 113796
+},
+{
+"file": "NexusOS/Purple-lion_galaxy.webp",
+"width": 3840,
+"height": 2400,
+"bytes": 113906
+},
+{
+"file": "NexusOS/Purple-night-sky-river.webp",
+"width": 1920,
+"height": 1080,
+"bytes": 108592
+},
+{
+"file": "NexusOS/Purple-night-street-view.webp",
+"width": 3840,
+"height": 2560,
+"bytes": 1273134
+},
+{
+"file": "NexusOS/Purple-sea-moon-stars.webp",
+"width": 3584,
+"height": 2048,
+"bytes": 1796830
+},
+{
+"file": "NexusOS/Purple-swirls.webp",
+"width": 2560,
+"height": 1440,
+"bytes": 574424
+},
+{
+"file": "NexusOS/Red-Stars-n-planet.webp",
+"width": 1600,
+"height": 1200,
+"bytes": 180468
+},
+{
+"file": "NexusOS/Red_Eclipse.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 715450
+},
+{
+"file": "NexusOS/Relaxed_Mario.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 90606
+},
+{
+"file": "NexusOS/Resthouse.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 1438942
+},
+{
+"file": "NexusOS/Retro - Programmer.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 615536
+},
+{
+"file": "NexusOS/Riding in a bus.webp",
+"width": 1280,
+"height": 800,
+"bytes": 98236
+},
+{
+"file": "NexusOS/River-Moutains-Cherry-Blosums.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 2210930
+},
+{
+"file": "NexusOS/River.webp",
+"width": 1920,
+"height": 1080,
+"bytes": 381392
+},
+{
+"file": "NexusOS/Riverside-Dark.webp",
+"width": 3840,
+"height": 2025,
+"bytes": 463892
+},
+{
+"file": "NexusOS/Riverside_light.webp",
+"width": 3840,
+"height": 2025,
+"bytes": 573512
+},
+{
+"file": "NexusOS/Scifi-Room.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 621376
+},
+{
+"file": "NexusOS/Smoky-rocks-by-sea.webp",
+"width": 1920,
+"height": 1282,
+"bytes": 217266
+},
+{
+"file": "NexusOS/Space-Nebula.webp",
+"width": 3840,
+"height": 2152,
+"bytes": 490444
+},
+{
+"file": "NexusOS/Spacepaper.webp",
+"width": 1920,
+"height": 1080,
+"bytes": 315432
+},
+{
+"file": "NexusOS/Staircase.webp",
+"width": 3840,
+"height": 2560,
+"bytes": 588862
+},
+{
+"file": "NexusOS/Star-moon-wallpaper.webp",
+"width": 2560,
+"height": 1600,
+"bytes": 247398
+},
+{
+"file": "NexusOS/StaryNightMoon.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 1243802
+},
+{
+"file": "NexusOS/Street-1.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 516856
+},
+{
+"file": "NexusOS/Street-2.webp",
+"width": 1920,
+"height": 1080,
+"bytes": 291452
+},
+{
+"file": "NexusOS/Study-table.webp",
+"width": 3840,
+"height": 2152,
+"bytes": 959010
+},
+{
+"file": "NexusOS/Summer-Mojito.webp",
+"width": 3840,
+"height": 2827,
+"bytes": 799516
+},
+{
+"file": "NexusOS/Summer-Scene-Dark.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 271188
+},
+{
+"file": "NexusOS/Summer-Scene-Light.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 522070
+},
+{
+"file": "NexusOS/Sun-Setting-Horizon.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 371920
+},
+{
+"file": "NexusOS/Sunset-Forrest.webp",
+"width": 2912,
+"height": 1632,
+"bytes": 1021536
+},
+{
+"file": "NexusOS/Sunset-room.webp",
+"width": 2912,
+"height": 1632,
+"bytes": 336724
+},
+{
+"file": "NexusOS/Techno-Geek.webp",
+"width": 2912,
+"height": 1632,
+"bytes": 362526
+},
+{
+"file": "NexusOS/Tokyo_Pink.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 615650
+},
+{
+"file": "NexusOS/Tower-Night.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 560892
+},
+{
+"file": "NexusOS/Tree_dark.webp",
+"width": 1920,
+"height": 1080,
+"bytes": 113694
+},
+{
+"file": "NexusOS/Tree_light.webp",
+"width": 1920,
+"height": 1080,
+"bytes": 142952
+},
+{
+"file": "NexusOS/True Love.webp",
+"width": 2250,
+"height": 1500,
+"bytes": 206078
+},
+{
+"file": "NexusOS/Under_Starlit_Sky.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 1420810
+},
+{
+"file": "NexusOS/Video Game - The Blackstreets.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 1171540
+},
+{
+"file": "NexusOS/Village-Dark.webp",
+"width": 3840,
+"height": 2025,
+"bytes": 902138
+},
+{
+"file": "NexusOS/Village-Light.webp",
+"width": 3840,
+"height": 2025,
+"bytes": 1153998
+},
+{
+"file": "NexusOS/Wet-Road.webp",
+"width": 3840,
+"height": 2561,
+"bytes": 1444046
+},
+{
+"file": "NexusOS/anime-wall.webp",
+"width": 3837,
+"height": 2148,
+"bytes": 1403062
+},
+{
+"file": "NexusOS/archlinux-archbtw.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 107846
+},
+{
+"file": "NexusOS/archlinux-archwave.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 185734
+},
+{
+"file": "NexusOS/archlinux-archwaveinv.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 203558
+},
+{
+"file": "NexusOS/archlinux-awesome.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 123492
+},
+{
+"file": "NexusOS/archlinux-conference.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 33524
+},
+{
+"file": "NexusOS/archlinux-geolanes.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 1056148
+},
+{
+"file": "NexusOS/archlinux-geowaves.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 1217998
+},
+{
+"file": "NexusOS/archlinux-gritty.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 2005820
+},
+{
+"file": "NexusOS/archlinux-landscape.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 1233512
+},
+{
+"file": "NexusOS/archlinux-lone.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 214680
+},
+{
+"file": "NexusOS/archlinux-mountain.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 1888538
+},
+{
+"file": "NexusOS/archlinux-reflected.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 1259282
+},
+{
+"file": "NexusOS/archlinux-simple.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 30334
+},
+{
+"file": "NexusOS/archlinux-small.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 17820
+},
+{
+"file": "NexusOS/archlinux-snow.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 1292000
+},
+{
+"file": "NexusOS/archlinux-split.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 24706
+},
+{
+"file": "NexusOS/archlinux-sunset.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 410118
+},
+{
+"file": "NexusOS/archlinux-svalbard.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 1950426
+},
+{
+"file": "NexusOS/archlinux-wave.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 328758
+},
+{
+"file": "NexusOS/archlinux-wild.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 716400
+},
+{
+"file": "NexusOS/archlinux-wirefeather.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 1784024
+},
+{
+"file": "NexusOS/archlinux-wireparts.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 187680
+},
+{
+"file": "NexusOS/astralbed.webp",
+"width": 1920,
+"height": 1080,
+"bytes": 358888
+},
+{
+"file": "NexusOS/girl-laying-down.webp",
+"width": 3840,
+"height": 1982,
+"bytes": 712602
+},
+{
+"file": "NexusOS/highway_dark.webp",
+"width": 2048,
+"height": 1300,
+"bytes": 64462
+},
+{
+"file": "NexusOS/highway_light.webp",
+"width": 1920,
+"height": 1080,
+"bytes": 92228
+},
+{
+"file": "NexusOS/japan-street-Dark.webp",
+"width": 3840,
+"height": 2025,
+"bytes": 759784
+},
+{
+"file": "NexusOS/japan-street-Light.webp",
+"width": 3840,
+"height": 2025,
+"bytes": 908530
+},
+{
+"file": "NexusOS/kitty_dark.webp",
+"width": 2350,
+"height": 1230,
+"bytes": 13440
+},
+{
+"file": "NexusOS/kitty_light.webp",
+"width": 2350,
+"height": 1230,
+"bytes": 15924
+},
+{
+"file": "NexusOS/purple-circle-mountain.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 870274
+},
+{
+"file": "NexusOS/purple-sky-rocks-water.webp",
+"width": 900,
+"height": 450,
+"bytes": 39680
+},
+{
+"file": "NexusOS/purple_gasstation_abstract_dark_night.webp",
+"width": 3840,
+"height": 1924,
+"bytes": 1027268
+},
+{
+"file": "NexusOS/purpled-night.webp",
+"width": 1920,
+"height": 1080,
+"bytes": 81986
+},
+{
+"file": "NexusOS/railroad-horizon.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 259608
+},
+{
+"file": "NexusOS/rain-house-tree.webp",
+"width": 3508,
+"height": 2339,
+"bytes": 1280628
+},
+{
+"file": "NexusOS/random_wallpaper.webp",
+"width": 3467,
+"height": 2000,
+"bytes": 989306
+},
+{
+"file": "NexusOS/rocks_in_the_water.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 358198
+},
+{
+"file": "NexusOS/sea1.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 825098
+},
+{
+"file": "NexusOS/skysea.webp",
+"width": 1920,
+"height": 1080,
+"bytes": 143360
+},
+{
+"file": "NexusOS/space-desktop.webp",
+"width": 2560,
+"height": 1440,
+"bytes": 266786
+},
+{
+"file": "NexusOS/space-planets-stars.webp",
+"width": 1920,
+"height": 1080,
+"bytes": 159752
+},
+{
+"file": "NexusOS/summer_1am-1920x1080.webp",
+"width": 2560,
+"height": 1600,
+"bytes": 204576
+},
+{
+"file": "NexusOS/sunrise-horse-head-rock-bermagui-new-south-wales-australia-end-world-172241321.webp",
+"width": 800,
+"height": 534,
+"bytes": 75496
+},
+{
+"file": "NexusOS/sunrise-landscape.webp",
+"width": 1920,
+"height": 1080,
+"bytes": 337014
+},
+{
+"file": "NexusOS/wallhaven-1qr6mg.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 458768
+},
+{
+"file": "NexusOS/wallhaven-212k56.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 161610
+},
+{
+"file": "NexusOS/wallhaven-21d6g9.webp",
+"width": 1920,
+"height": 1080,
+"bytes": 167266
+},
+{
+"file": "NexusOS/wallhaven-3q5k8y.webp",
+"width": 2560,
+"height": 1440,
+"bytes": 266556
+},
+{
+"file": "NexusOS/wallhaven-3qwqld.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 249990
+},
+{
+"file": "NexusOS/wallhaven-6ll6l6.webp",
+"width": 2205,
+"height": 1240,
+"bytes": 66278
+},
+{
+"file": "NexusOS/wallhaven-7j92lo.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 1177274
+},
+{
+"file": "NexusOS/wallhaven-8g9wyy.webp",
+"width": 2560,
+"height": 1440,
+"bytes": 72652
+},
+{
+"file": "NexusOS/wallhaven-d8k5rm.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 1256636
+},
+{
+"file": "NexusOS/wallhaven-e83mxl.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 474760
+},
+{
+"file": "NexusOS/wallhaven-gw12kl.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 1212230
+},
+{
+"file": "NexusOS/wallhaven-gw5ypd.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 571048
+},
+{
+"file": "NexusOS/wallhaven-gwde5e.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 89186
+},
+{
+"file": "NexusOS/wallhaven-gwdvxq.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 3082750
+},
+{
+"file": "NexusOS/wallhaven-jedgo5.webp",
+"width": 1920,
+"height": 1080,
+"bytes": 722496
+},
+{
+"file": "NexusOS/wallhaven-jedrqw.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 1975150
+},
+{
+"file": "NexusOS/wallhaven-lyjvl2.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 1762350
+},
+{
+"file": "NexusOS/wallhaven-mll7j1.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 684196
+},
+{
+"file": "NexusOS/wallhaven-mlzoy1.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 1682348
+},
+{
+"file": "NexusOS/wallhaven-ogjwvl.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 2983402
+},
+{
+"file": "NexusOS/wallhaven-ogyvpl.webp",
+"width": 1920,
+"height": 1080,
+"bytes": 476732
+},
+{
+"file": "NexusOS/wallhaven-qrow67.webp",
+"width": 3840,
+"height": 2161,
+"bytes": 1326182
+},
+{
+"file": "NexusOS/wallhaven-rq6j57.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 1093592
+},
+{
+"file": "NexusOS/wallhaven-rqo8km.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 101994
+},
+{
+"file": "NexusOS/wallhaven-w53elq.jpg",
+"width": 2160,
+"height": 1215,
+"bytes": 2741330
+},
+{
+"file": "NexusOS/wallhaven-w53elq.webp",
+"width": 2160,
+"height": 1215,
+"bytes": 536874
+},
+{
+"file": "NexusOS/wallhaven-w5xdzx.webp",
+"width": 3840,
+"height": 2160,
+"bytes": 1603842
+},
+{
+"file": "NexusOS/wallhaven-yq5mlk.webp",
+"width": 3600,
+"height": 2025,
+"bytes": 1221630
+},
+{
+"file": "NexusOS/wallhaven-yqkl97.jpg",
+"width": 2074,
+"height": 1166,
+"bytes": 976307
+},
+{
+"file": "NexusOS/wallhaven-yqkl97.webp",
+"width": 2074,
+"height": 1166,
+"bytes": 292036
+},
+{
 "file": "iNiR/0603d398cfb2bb0d2f3ad6c5d8eed54b.webp",
 "width": 3200,
 "height": 1800,
