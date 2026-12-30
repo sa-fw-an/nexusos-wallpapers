@@ -160,7 +160,12 @@ $("viewer").addEventListener("close", () => {
   tile?.focus({ preventScroll: true }); tile?.scrollIntoView({ block: "nearest" });
 });
 $("viewer").addEventListener("cancel", e => { e.preventDefault(); leave(); });
-$("grid").addEventListener("click", e => { if (e.target.closest(".tile") && !e.ctrlKey && !e.metaKey && !e.shiftKey) opened = true; });
+$("grid").addEventListener("click", e => {
+  const tile = e.target.closest(".tile");
+  if (!tile || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return; // a new tab or window is the browser's
+  e.preventDefault(); // open at once, not only when the address has changed
+  history.pushState(null, "", tile.getAttribute("href")); opened = true; fromAddress();
+});
 $("close").onclick = leave;
 $("prev").onclick = () => step(-1);
 $("next").onclick = () => step(1);
