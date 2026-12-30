@@ -8,7 +8,6 @@ let all = [], shown = [], drawn = 0, current = null, source = "", loading = null
 const encode = file => file.split("/").map(encodeURIComponent).join("/");
 const full = w => source + encode(w.file);
 const small = w => w.preview ? `previews/${encode(w.file)}.webp?v=${w.bytes}` : full(w);
-const fold = text => text.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase();
 const megabytes = n => n < 1e6 ? `${Math.max(1, Math.round(n / 1e3))} KB` : `${(n / 1e6).toFixed(1)} MB`;
 
 function title(name) {
@@ -21,7 +20,7 @@ function item([file, width, height, bytes, preview]) {
   let key = 2166136261; // the same mixed order for everybody and on every visit
   for (const c of file) key = Math.imul(key ^ c.codePointAt(0), 16777619);
   key ^= key >>> 15; key = Math.imul(key, 2246822507); key ^= key >>> 13;
-  return { file, preview, width, height, bytes, name, title: title(name), words: fold(`${name} ${title(name)}`), key: key >>> 0 };
+  return { file, preview, width, height, bytes, name, title: title(name), key: key >>> 0 };
 }
 
 const SIZES = {
@@ -29,38 +28,25 @@ const SIZES = {
   "4k": w => w.width * w.height >= 3840 * 2160,
   tall: w => w.height > w.width,
 };
-const ORDERS = {
-  name: (a, b) => a.title.localeCompare(b.title, "en", { numeric: true }),
-  big: (a, b) => b.width * b.height - a.width * a.height || b.bytes - a.bytes,
-};
-
-const filters = { q: "", size: "", sort: "" };
+let size = "";
 
 function readAddress() {
-  const p = new URLSearchParams(location.search);
-  for (const k in filters) filters[k] = p.get(k) ?? "";
-  if (!(filters.size in SIZES)) filters.size = "";
-  if (!(filters.sort in ORDERS)) filters.sort = "";
-  $("search").value = filters.q; $("size").value = filters.size; $("sort").value = filters.sort;
+  size = new URLSearchParams(location.search).get("size") ?? "";
+  if (!Object.hasOwn(SIZES, size)) size = "";
+  $("size").value = size;
 }
 
 function writeAddress() {
-  const p = new URLSearchParams(Object.entries(filters).filter(([, v]) => v));
-  history.replaceState(history.state, "", (p.size ? "?" + p : location.pathname) + location.hash);
+  history.replaceState(history.state, "", (size ? "?size=" + size : location.pathname) + location.hash);
 }
 
 function apply() {
-  const words = fold(filters.q).split(/\s+/).filter(Boolean);
-  shown = all.filter(w => (SIZES[filters.size]?.(w) ?? true) && words.every(x => w.words.includes(x)));
-  shown.sort(ORDERS[filters.sort] ?? ((a, b) => a.key - b.key));
+  shown = size ? all.filter(SIZES[size]) : all;
   $("count").textContent = `${shown.length.toLocaleString("en")} ${shown.length === 1 ? "wallpaper" : "wallpapers"}`;
   drawn = 0;
   $("grid").replaceChildren();
   $("empty").hidden = shown.length > 0;
-  if (!shown.length) say("Nothing matches your search.", "Clear search", () => {
-    for (const k in filters) filters[k] = "";
-    $("search").value = $("size").value = $("sort").value = ""; apply();
-  });
+  if (!shown.length) say("No wallpaper in this size.", "Show all", () => { $("size").value = size = ""; apply(); });
   writeAddress(); draw();
 }
 
@@ -204,13 +190,7 @@ $("download").onclick = async () => {
 };
 
 // ---- the rest
-let typing;
-$("search").oninput = e => { clearTimeout(typing); typing = setTimeout(() => { filters.q = e.target.value.trim(); apply(); }, 120); };
-$("size").onchange = e => { filters.size = e.target.value; apply(); };
-$("sort").onchange = e => { filters.sort = e.target.value; apply(); };
-$("credits-open").onclick = () => $("credits").showModal();
-$("credits-close").onclick = () => $("credits").close();
-$("credits").onclick = e => { if (e.target === $("credits")) $("credits").close(); };
+$("size").onchange = e => { size = e.target.value; apply(); scrollTo(0, 0); };
 addEventListener("hashchange", fromAddress);
 
 $("theme").onclick = e => {
@@ -235,7 +215,7 @@ async function start() {
     if (!answer.ok) throw new Error(answer.status);
     const list = await answer.json();
     source = `https://raw.githubusercontent.com/${list.repo}/${list.branch}/`;
-    all = list.items.map(item);
+    all = list.items.map(item).sort((a, b) => a.key - b.key);
     readAddress(); apply(); fromAddress();
   } catch {
     say("The wallpapers could not be loaded.", "Try again", start);
