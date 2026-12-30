@@ -17,11 +17,11 @@ function title(name) {
 }
 
 function item([file, width, height, bytes, preview]) {
-  const cut = file.indexOf("/"), set = cut < 0 ? "Other" : file.slice(0, cut), name = file.slice(cut + 1);
+  const name = file.slice(file.indexOf("/") + 1);
   let key = 2166136261; // the same mixed order for everybody and on every visit
   for (const c of file) key = Math.imul(key ^ c.codePointAt(0), 16777619);
   key ^= key >>> 15; key = Math.imul(key, 2246822507); key ^= key >>> 13;
-  return { file, preview, width, height, bytes, set, name, title: title(name), words: fold(`${name} ${title(name)} ${set}`), key: key >>> 0 };
+  return { file, preview, width, height, bytes, name, title: title(name), words: fold(`${name} ${title(name)}`), key: key >>> 0 };
 }
 
 const SIZES = {
@@ -34,14 +34,13 @@ const ORDERS = {
   big: (a, b) => b.width * b.height - a.width * a.height || b.bytes - a.bytes,
 };
 
-const filters = { q: "", set: "", size: "", sort: "" };
+const filters = { q: "", size: "", sort: "" };
 
 function readAddress() {
   const p = new URLSearchParams(location.search);
   for (const k in filters) filters[k] = p.get(k) ?? "";
   if (!(filters.size in SIZES)) filters.size = "";
   if (!(filters.sort in ORDERS)) filters.sort = "";
-  if (!all.some(w => w.set === filters.set)) filters.set = "";
   $("search").value = filters.q; $("size").value = filters.size; $("sort").value = filters.sort;
 }
 
@@ -50,23 +49,10 @@ function writeAddress() {
   history.replaceState(history.state, "", (p.size ? "?" + p : location.pathname) + location.hash);
 }
 
-function drawSets() {
-  const counts = new Map();
-  for (const w of all) counts.set(w.set, (counts.get(w.set) ?? 0) + 1);
-  const sorted = [...counts].sort((a, b) => b[1] - a[1]);
-  $("sets").replaceChildren(...[["", all.length], ...sorted].map(([set, n]) => {
-    const b = document.createElement("button"), count = document.createElement("span");
-    b.type = "button"; b.dataset.set = set; b.textContent = set || "All"; count.textContent = n; b.append(count);
-    b.onclick = () => { filters.set = set; apply(); };
-    return b;
-  }));
-}
-
 function apply() {
   const words = fold(filters.q).split(/\s+/).filter(Boolean);
-  shown = all.filter(w => (!filters.set || w.set === filters.set) && (SIZES[filters.size]?.(w) ?? true) && words.every(x => w.words.includes(x)));
+  shown = all.filter(w => (SIZES[filters.size]?.(w) ?? true) && words.every(x => w.words.includes(x)));
   shown.sort(ORDERS[filters.sort] ?? ((a, b) => a.key - b.key));
-  for (const b of $("sets").children) b.setAttribute("aria-pressed", b.dataset.set === filters.set);
   $("count").textContent = `${shown.length.toLocaleString("en")} ${shown.length === 1 ? "wallpaper" : "wallpapers"}`;
   drawn = 0;
   $("grid").replaceChildren();
@@ -118,12 +104,12 @@ function show(w) {
   const at = shown.indexOf(w);
   $("v-name").textContent = w.title;
   const facts = $("v-facts");
-  facts.textContent = (w.width ? `${w.width} × ${w.height}, ${megabytes(w.bytes)}, ` : "") + w.set;
+  facts.textContent = w.width ? `${w.width} × ${w.height}, ${megabytes(w.bytes)}` : "";
   const id = /^wallhaven-([a-z0-9]{6})\b/.exec(w.name)?.[1];
   if (id) {
     const a = document.createElement("a");
     a.href = `https://wallhaven.cc/w/${id}`; a.target = "_blank"; a.rel = "noopener"; a.textContent = "Source";
-    facts.append(", ", a);
+    facts.append(facts.textContent ? ", " : "", a);
   }
   $("prev").disabled = $("next").disabled = false;
   $("prev").hidden = at <= 0; $("next").hidden = at < 0 || at >= shown.length - 1;
@@ -250,7 +236,7 @@ async function start() {
     const list = await answer.json();
     source = `https://raw.githubusercontent.com/${list.repo}/${list.branch}/`;
     all = list.items.map(item);
-    readAddress(); drawSets(); apply(); fromAddress();
+    readAddress(); apply(); fromAddress();
   } catch {
     say("The wallpapers could not be loaded.", "Try again", start);
   }

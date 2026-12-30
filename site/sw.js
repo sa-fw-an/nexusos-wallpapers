@@ -2,7 +2,16 @@
 // one is never out of date. The page and the list come from the network, the kept copy stands in without one.
 const FILES = "files-1", PICTURES = "pictures-1", MOST = 2000;
 
-self.addEventListener("install", () => self.skipWaiting());
+// the first visit is loaded before this file runs: fetch the page and what belongs to it once more, mostly from the browser's cache
+async function first() {
+  const base = self.registration.scope, cache = await caches.open(FILES);
+  const page = await fetch(base);
+  if (page.status !== 200) return;
+  const parts = [...(await page.clone().text()).matchAll(/(?:href|src)="([^":]+\?v=[^"]+)"/g)].map(m => new URL(m[1], base).href);
+  await cache.addAll([...new Set(parts), new URL("list.json", base).href]);
+  await cache.put(base, page);
+}
+self.addEventListener("install", e => { self.skipWaiting(); e.waitUntil(first().catch(() => {})); });
 self.addEventListener("activate", e => e.waitUntil((async () => {
   for (const name of await caches.keys()) if (name !== FILES && name !== PICTURES) await caches.delete(name);
   await trim(FILES, 24); await trim(PICTURES, MOST);

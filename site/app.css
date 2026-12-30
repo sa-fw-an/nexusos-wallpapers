@@ -41,10 +41,6 @@ button:active { scale: .96; }
 input, select { background: var(--card); padding: 0 14px; border: 1px solid transparent; }
 input { flex: 1; min-width: 0; }
 input::placeholder { color: var(--soft); opacity: 1; }
-.sets { display: flex; gap: 8px; margin-top: 8px; padding: 4px; margin-inline: -4px; overflow-x: auto; scrollbar-width: none; }
-.sets button { flex: none; color: var(--soft); }
-.sets button[aria-pressed="true"] { background: var(--tint); color: var(--on-tint); font-weight: 600; }
-.sets span { margin-left: 8px; font-variant-numeric: tabular-nums; font-weight: 400; }
 #count { color: var(--soft); margin: 16px 0 12px; min-height: 22px; font-variant-numeric: tabular-nums; }
 #grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 12px; }
 .tile { position: relative; display: block; aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: var(--card); color: #fff; text-decoration: none; }
@@ -86,9 +82,8 @@ h2 { font-size: 18px; font-weight: 600; overflow-wrap: anywhere; }
 @media (hover: hover) {
   button:hover { background: var(--raised); }
   .quiet:hover { background: var(--card); }
-  .main:hover, .sets button[aria-pressed="true"]:hover { filter: brightness(1.06); }
+  .main:hover { filter: brightness(1.06); }
   .main:hover { background: var(--accent); }
-  .sets button[aria-pressed="true"]:hover { background: var(--tint); }
   .step:hover { background: rgb(60 62 64 / .92); }
   .tile:hover img { scale: 1.03; }
   .tile:hover span { opacity: 1; translate: 0; }
