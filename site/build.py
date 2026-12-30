@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Puts the website together: python3 site/build.py OUT
 
-OUT gets the page, the previews and list.json with every picture of the repository. A picture
+OUT gets the page, the previews and list.json with every picture of the repository. tags.json says which
+pictures belong to a tag, in the order the page shows the tags. A picture
 without an entry in index.json or without a preview is read from git and gets both here.
 Full-size pictures are not copied, visitors get them from raw.githubusercontent.com.
 """
@@ -47,6 +48,11 @@ def main(out):
     shutil.rmtree(out, ignore_errors=True)
     out.mkdir(parents=True)
     listed = {e["file"]: [e["width"], e["height"], e["bytes"]] for e in json.loads((ROOT / "index.json").read_text("utf-8"))}
+    tags = json.loads((ROOT / "tags.json").read_text("utf-8"))
+    tagged = {}
+    for number, files in enumerate(tags.values()):
+        for name in files:
+            tagged.setdefault(name, []).append(number)
     items = []
     for name in pictures():
         preview = f"previews/{name}.webp"
@@ -63,11 +69,13 @@ def main(out):
                 print(f"no preview for {name}: {error}")  # the page shows the picture itself
                 size = (0, 0)
             facts = facts or [*size, len(data)]
-        items.append([name, *facts, int(ready)])
+        items.append([name, *facts, int(ready), tagged.pop(name, [])])
+    for name in tagged:
+        print(f"tags.json names a picture that does not exist: {name}")
     if not items:
         sys.exit("no pictures found")
     (out / "list.json").write_text(
-        json.dumps({"repo": REPO, "branch": BRANCH, "items": items}, ensure_ascii=False, separators=(",", ":")), "utf-8")
+        json.dumps({"repo": REPO, "branch": BRANCH, "tags": list(tags), "items": items}, ensure_ascii=False, separators=(",", ":")), "utf-8")
 
     page = [p for p in sorted(SITE.iterdir()) if p.is_file() and p.suffix != ".py"]
     version = hashlib.sha256(b"".join(p.read_bytes() for p in page)).hexdigest()[:10]

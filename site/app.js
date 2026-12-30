@@ -12,15 +12,16 @@ const megabytes = n => n < 1e6 ? `${Math.max(1, Math.round(n / 1e3))} KB` : `${(
 
 function title(name) {
   const text = name.replace(/\.[^.]+$/, "").replace(/[_\s]+/g, " ").replace(/(?<=\D)-(?=\D)|\s-\s/g, " ").trim();
+  if (/^[0-9a-f]{16,}$/i.test(text)) return "";
   return text ? text[0].toUpperCase() + text.slice(1) : name;
 }
 
-function item([file, width, height, bytes, preview]) {
+function item([file, width, height, bytes, preview, tags]) {
   const name = file.slice(file.indexOf("/") + 1);
   let key = 2166136261; // the same mixed order for everybody and on every visit
   for (const c of file) key = Math.imul(key ^ c.codePointAt(0), 16777619);
   key ^= key >>> 15; key = Math.imul(key, 2246822507); key ^= key >>> 13;
-  return { file, preview, width, height, bytes, name, title: title(name), key: key >>> 0 };
+  return { file, preview, tags, width, height, bytes, name, title: title(name) || names[tags[0]] || "Wallpaper", key: key >>> 0 };
 }
 
 const SIZES = {
@@ -28,25 +29,45 @@ const SIZES = {
   "4k": w => w.width * w.height >= 3840 * 2160,
   tall: w => w.height > w.width,
 };
-let size = "";
+let size = "", tag = "", names = [];
 
 function readAddress() {
-  size = new URLSearchParams(location.search).get("size") ?? "";
+  const p = new URLSearchParams(location.search);
+  size = p.get("size") ?? ""; tag = p.get("tag") ?? "";
+  if (!names.includes(tag)) tag = "";
   if (!Object.hasOwn(SIZES, size)) size = "";
   $("size").value = size;
 }
 
 function writeAddress() {
-  history.replaceState(history.state, "", (size ? "?size=" + size : location.pathname) + location.hash);
+  const p = new URLSearchParams();
+  if (tag) p.set("tag", tag);
+  if (size) p.set("size", size);
+  history.replaceState(history.state, "", (p.size ? "?" + p : location.pathname) + location.hash);
+}
+
+function drawTags() {
+  $("tags").replaceChildren(...["", ...names].map(name => {
+    const b = document.createElement("button");
+    b.type = "button"; b.dataset.tag = name; b.textContent = name || "All";
+    b.onclick = () => { tag = name; apply(); scrollTo(0, 0); };
+    return b;
+  }));
 }
 
 function apply() {
-  shown = size ? all.filter(SIZES[size]) : all;
+  const at = names.indexOf(tag);
+  shown = all.filter(w => (at < 0 || w.tags.includes(at)) && (!size || SIZES[size](w)));
+  for (const b of $("tags").children) {
+    const on = b.dataset.tag === tag;
+    b.setAttribute("aria-pressed", on);
+    if (on) $("tags").scrollTo({ left: b.offsetLeft - ($("tags").clientWidth - b.offsetWidth) / 2, behavior: calm.matches ? "auto" : "smooth" });
+  }
   $("count").textContent = `${shown.length.toLocaleString("en")} ${shown.length === 1 ? "wallpaper" : "wallpapers"}`;
   drawn = 0;
   $("grid").replaceChildren();
   $("empty").hidden = shown.length > 0;
-  if (!shown.length) say("No wallpaper in this size.", "Show all", () => { $("size").value = size = ""; apply(); });
+  if (!shown.length) say("No wallpaper of this kind in this size.", "Show all", () => { $("size").value = size = tag = ""; apply(); });
   writeAddress(); draw();
 }
 
@@ -99,7 +120,9 @@ function show(w) {
   }
   $("prev").disabled = $("next").disabled = false;
   $("prev").hidden = at <= 0; $("next").hidden = at < 0 || at >= shown.length - 1;
+  drawStrip(at);
   $("v-small").src = small(w); $("v-small").alt = w.title;
+  $("stage").style.setProperty("--shape", w.width ? w.width / w.height : 16 / 9);
   const big = $("v-full");
   big.classList.remove("ready"); big.removeAttribute("src");
   clearTimeout(loading);
@@ -110,9 +133,30 @@ let pause = 0; // GitHub limits how much one address may fetch: after a refusal 
 $("v-full").onerror = () => { if ($("v-full").hasAttribute("src")) pause = Date.now() + 60000; };
 $("v-full").onload = () => $("v-full").classList.add("ready");
 
+// the neighbours, from the previews that are already here
+function drawStrip(at) {
+  const reach = innerWidth > 1100 ? 3 : 2, old = new Map([...$("strip").children].map(b => [b.dataset.file, b])), row = [];
+  for (let i = at - reach; at >= 0 && i <= at + reach; i++) {
+    const w = shown[i];
+    let b = w && old.get(w.file);
+    if (!b) {
+      b = document.createElement(w ? "button" : "span"); // a gap keeps the current one in the middle
+      if (w) {
+        const img = document.createElement("img");
+        b.type = "button"; b.dataset.file = w.file; b.tabIndex = -1; b.setAttribute("aria-label", w.title);
+        b.onclick = () => step(shown.indexOf(w) - shown.indexOf(current));
+        img.alt = ""; img.src = small(w); b.append(img);
+      }
+    }
+    if (i === at) b.setAttribute("aria-current", "true"); else b.removeAttribute("aria-current");
+    row.push(b);
+  }
+  $("strip").replaceChildren(...row);
+}
+
 function step(by) {
   const at = shown.indexOf(current), w = at < 0 ? null : shown[at + by];
-  if (!w) return;
+  if (!w || !by) return;
   history.replaceState(history.state, "", "#" + encode(w.file)); show(w);
   while (drawn <= at + by && drawn < shown.length) draw();
 }
@@ -141,8 +185,8 @@ $("grid").addEventListener("click", e => {
 $("close").onclick = leave;
 $("prev").onclick = () => step(-1);
 $("next").onclick = () => step(1);
-$("viewer").addEventListener("keydown", e => {
-  if (e.altKey || e.ctrlKey || e.metaKey) return;
+document.addEventListener("keydown", e => { // the pressed button may be gone from the strip, and the focus with it
+  if (!$("viewer").open || e.altKey || e.ctrlKey || e.metaKey) return;
   if (e.key === "ArrowLeft") step(-1); else if (e.key === "ArrowRight") step(1); else return;
   e.preventDefault();
 });
@@ -215,8 +259,9 @@ async function start() {
     if (!answer.ok) throw new Error(answer.status);
     const list = await answer.json();
     source = `https://raw.githubusercontent.com/${list.repo}/${list.branch}/`;
+    names = list.tags;
     all = list.items.map(item).sort((a, b) => a.key - b.key);
-    readAddress(); apply(); fromAddress();
+    readAddress(); drawTags(); apply(); fromAddress();
   } catch {
     say("The wallpapers could not be loaded.", "Try again", start);
   }
